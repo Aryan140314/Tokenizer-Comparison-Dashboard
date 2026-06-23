@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="590" viewBox="0 0 1120 590" role="img" aria-labelledby="title desc">
+  <title id="title">Tokenizer Comparison Dashboard Architecture</title>
+  <desc id="desc">User input flows to the comparison engine, then BERT, GPT, and SentencePiece tokenizers, followed by metrics and charts with export.</desc>
+  <defs>
+    <style>
+      .box { stroke-width:2; rx:14; }
+      .label { font: 600 20px Arial, sans-serif; fill:#f5f7fb; text-anchor:middle; }
+      .small { font: 15px Arial, sans-serif; fill:#c3ccdc; text-anchor:middle; }
+      .arrow { stroke:#86a9ff; stroke-width:3; fill:none; marker-end:url(#arrow); }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#86a9ff"/></marker>
+  </defs>
+  <rect width="1120" height="590" fill="#0e1117"/>
+  <text x="560" y="42" class="label" font-size="27">Tokenizer Comparison Dashboard</text>
+  <rect x="420" y="72" width="280" height="70" class="box" fill="#23324f" stroke="#86a9ff"/>
+  <text x="560" y="106" class="label">User Input</text><text x="560" y="128" class="small">Streamlit controls</text>
+  <path d="M560 142 L560 188" class="arrow"/>
+  <rect x="385" y="190" width="350" height="70" class="box" fill="#243d3b" stroke="#57d5bc"/>
+  <text x="560" y="224" class="label">Comparison Engine</text><text x="560" y="246" class="small">timing and orchestration</text>
+  <path d="M560 260 L560 300 L190 300 L190 338" class="arrow"/>
+  <path d="M560 260 L560 338" class="arrow"/>
+  <path d="M560 260 L560 300 L930 300 L930 338" class="arrow"/>
+  <rect x="70" y="340" width="240" height="72" class="box" fill="#392d50" stroke="#be9cff"/>
+  <text x="190" y="374" class="label">BERT</text><text x="190" y="396" class="small">WordPiece</text>
+  <rect x="440" y="340" width="240" height="72" class="box" fill="#392d50" stroke="#be9cff"/>
+  <text x="560" y="374" class="label">GPT</text><text x="560" y="396" class="small">BPE</text>
+  <rect x="810" y="340" width="240" height="72" class="box" fill="#392d50" stroke="#be9cff"/>
+  <text x="930" y="374" class="label">SentencePiece</text><text x="930" y="396" class="small">Unigram</text>
+  <path d="M190 412 L190 450 L560 450 L560 478" class="arrow"/>
+  <path d="M560 412 L560 478" class="arrow"/>
+  <path d="M930 412 L930 450 L560 450" class="arrow"/>
+  <rect x="385" y="480" width="350" height="70" class="box" fill="#4b3824" stroke="#f6b75d"/>
+  <text x="560" y="514" class="label">Metrics and Presentation</text><text x="560" y="536" class="small">tables, charts, OOV analysis, CSV export</text>
+</svg>

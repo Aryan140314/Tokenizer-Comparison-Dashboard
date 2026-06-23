@@ -1,0 +1,8 @@
+Transformers are amazing.
+Generative AI is changing the world.
+Natural Language Processing is fun.
+ChatGPT is an AI assistant.
+Tokenization is the first step in NLP.
+BERT uses WordPiece tokenization.
+GPT uses Byte Pair Encoding.
+LLaMA uses SentencePiece.
