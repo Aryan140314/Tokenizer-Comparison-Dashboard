@@ -46,11 +46,17 @@ The first run downloads the required Hugging Face tokenizer files.
 
 ## Screenshots
 
-Capture real renders after running the dashboard and store them in [`screenshots/`](screenshots/README.md):
+### Dashboard Home
 
-- `dashboard_home.png`
-- `comparison_example.png`
-- `oov_analysis.png`
+![Dashboard home](screenshots/dashboard_home.png)
+
+### Tokenizer Comparison
+
+![Tokenizer comparison results](screenshots/comparison_example.png)
+
+### Rare Word Analysis
+
+![Rare word analysis](screenshots/oov_analysis.png)
 
 ## Results and Benchmarking Notes
 
